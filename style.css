@@ -1,0 +1,105 @@
+.nav{
+    padding: 10px;
+    padding-right: 43.8px;
+    padding-left: 40px;
+    font-size: 25px;
+    background-color: hsl(217, 64%, 73%);
+    font-family: Roboto, sans-serif;
+    color: #070cfa;
+}
+.nav:hover{
+    background-color: hsl(198, 56%, 59%);
+    transition: 0.59s;
+    box-shadow: 2px 2px 5px blue;
+    color:black;
+}
+nav{
+    text-align: center;
+    max-width: 600px;
+    display: flex;
+}
+h1{
+    text-align: center;
+    font-family: Roboto, sans-serif;
+    color: #070cfa;
+}
+h2{
+    text-align: center;
+    font-family: Roboto, sans-serif;
+    color: #070cfa;
+}
+h3{
+    text-align: center;
+    font-family: Roboto, sans-serif;
+    color: #070cfa;
+}
+p{
+    font-family: Roboto, sans-serif;
+    margin: 10px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: #070cfa;
+}
+@media screen and (min-width: 760px){
+    .nav{padding-left: 30vh;
+    padding-right: 30vh;}
+    p{margin: 20px;
+    }
+    .blog{
+    flex-basis: 49%;
+    }
+}
+html{
+    background-color: #349eeb;
+}
+img{
+    border-radius: 100px;
+    display: block;
+    margin: auto;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+.contactsub{
+    padding: 25px;
+    background-color: #32a864;
+    border-radius: 100px;
+    font-size: 2em;
+}
+.contactsub:hover{
+    background-color: hsl(146, 78%, 55%);
+    border-radius: 100px;
+    font-size: 40px;
+    transition: 0.59s;
+    box-shadow: 5px 5px 10px #376b56;
+}
+#phone{
+    color: #070cfa;
+    text-align: center;
+}
+.blog{
+    border: 2px solid;
+
+}
+#first{
+    background-color: #6dd6ac;
+}
+#second{
+    background-color: #d3e356;
+}
+#third{
+    background-color: #ed901f;
+}
+#fourth{
+    background-color: #ed2d1f;
+}
+.docu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
